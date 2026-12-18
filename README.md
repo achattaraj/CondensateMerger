@@ -16,6 +16,7 @@ __5. ClusterProperty__ contains python scripts used to analyze the biophysical p
 
 
 ## Useful Links
+- Please see the [CASPULE](https://caspule.github.io/caspule/) framework 
 - [How to run LAMMPS](https://docs.lammps.org/Run_head.html)
 - [bond_style harmonic/shift/cut](https://docs.lammps.org/bond_harmonic_shift_cut.html) (Note: This bond style can only be used if LAMMPS was built with the EXTRA-MOLECULE package)
 - [bond formation in LAMMPS](https://www.afs.enea.it/software/lammps/doc17/html/fix_bond_create.html). The modified version (**bond/create/random**) can be found in this [article](https://pubs.aip.org/aip/jcp/article-abstract/142/13/134102/901994/A-parallel-algorithm-for-step-and-chain-growth?redirectedFrom=fulltext) 
